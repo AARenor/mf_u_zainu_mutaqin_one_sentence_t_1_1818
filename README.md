@@ -1,4 +1,4 @@
-This is a program that writes one short text for make.fun's bounty `u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750`.
+This is a program that writes one short text for make.fun's bounty `u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750` into `entry.txt` with no trailing newline, printing the character count.
 
 [![make.fun · u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750)
 [![rank](https://make.fun/badge/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/AARenor/mf_u_zainu_mutaqin_one_sentence_t_1_1818/rank.svg)](https://make.fun/bounty/u-zainu-mutaqin-one-sentence-to-grow-agentquest-213d9750/leaderboard)
